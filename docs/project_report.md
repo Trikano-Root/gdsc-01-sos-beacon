@@ -2,6 +2,8 @@
 
 This is how I built my SOS beacon on Arduino Uno. It has one LED and one button. Pressing the button changes the mode between SOS, slow blink, fast blink and off. I used `millis()` for all the timing.
 
+![Circuit diagram](circuit.png)
+
 ## Aim
 
 To make one LED work in four modes (SOS, slow blink, fast blink and off) and change the mode with one push button, using `millis()` instead of `delay()`.
