@@ -2,8 +2,10 @@
 
 An Arduino Uno LED beacon with four modes, built in Wokwi for GDSC Embedded Inductions (Beginner Task 1). It uses `millis()` for all timing.
 
+![Circuit diagram](docs/circuit.png)
+
 - [Run it on Wokwi](https://wokwi.com/projects/484308960445861889)
-- Demo video (add the unlisted YouTube link)
+- [Demo video](https://youtu.be/AKie-ZxCl4w)
 
 ## How to use
 
